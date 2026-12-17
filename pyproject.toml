@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qqsg-auto-qixin"
+version = "0.1.0"
+description = "QQ三国自动开关齐心桌面工具"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.6",
+    "opencv-python>=4.8",
+    "numpy>=1.24",
+    "mss>=9.0",
+    "pynput>=1.7",
+]
+
+[project.scripts]
+qqsg-auto-qixin = "qqsg_qixin.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
